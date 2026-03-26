@@ -50,7 +50,7 @@ Or download from [nodejs.org](https://nodejs.org).
 ### 3. Install & Run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/calendar-widget.git
+git clone https://github.com/jamesamanganiello/calendar-widget.git
 cd calendar-widget
 npm install
 npm start

@@ -12,7 +12,7 @@ Features:
 Built it in a single session with Claude Code — went from idea to working desktop app in about an hour. Electron for the window management, Google Calendar API for the data, and a simple HTML/CSS timeline for the UI.
 
 The entire thing is open source if you want to try it yourself or build on it:
-https://github.com/YOUR_USERNAME/calendar-widget
+https://github.com/jamesamanganiello/calendar-widget
 
 If you time-block, what tools do you use to stay on track throughout the day?
 
