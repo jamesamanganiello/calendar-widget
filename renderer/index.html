@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Calendar</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- Draggable title bar -->
+    <div id="titlebar">
+      <div id="date-label"></div>
+      <div id="titlebar-controls">
+        <button id="btn-refresh" title="Refresh">↻</button>
+        <button id="btn-minimize" title="Hide (Cmd+Shift+C)">−</button>
+        <button id="btn-close" title="Quit">×</button>
+      </div>
+    </div>
+
+    <!-- Opacity slider -->
+    <div id="opacity-bar">
+      <input type="range" id="opacity-slider" min="30" max="100" value="100">
+    </div>
+
+    <!-- Auth screen -->
+    <div id="auth-screen" class="hidden">
+      <p>Connect your Google Calendar</p>
+      <button id="btn-auth">Sign In</button>
+      <p id="auth-hint">You'll need a credentials.json file.<br>See README for setup.</p>
+    </div>
+
+    <!-- Timeline -->
+    <div id="timeline-container">
+      <div id="timeline">
+        <!-- Hours and events rendered by JS -->
+      </div>
+      <div id="now-line"></div>
+    </div>
+
+    <!-- All-day events -->
+    <div id="allday-container" class="hidden">
+      <div id="allday-label">ALL DAY</div>
+      <div id="allday-events"></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

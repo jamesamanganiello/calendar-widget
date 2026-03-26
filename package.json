@@ -1,0 +1,17 @@
+{
+  "name": "calendar-widget",
+  "version": "1.0.0",
+  "description": "Floating always-on-top Google Calendar day view",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "auth": "node auth.js"
+  },
+  "dependencies": {
+    "electron-store": "^8.1.0",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}
